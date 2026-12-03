@@ -16,7 +16,7 @@ Feel free to test this and open a pull request with any results you find if you 
 This diagram provides a visual look into how network traffic reaches the server. Any client on the internet and your personal computer (used to connect to the server) go through the firewall. Only HTTP (80) is allowed in, and all other ports are blocked. Optionally, HTTPS (443) and SSH (22) can be allowed if needed: 
 <img width="1920" height="1200" alt="Architecture Diagram" src="https://github.com/user-attachments/assets/af263af4-f32b-444d-bf46-b49bf4190dae" />
 
-
+Asset Attribution: The icons and graphical elements used in this architecture diagram were sourced from Canva's built-in Elements library and are subject to Canva's applicable content licensing terms.
 
 ---
 
